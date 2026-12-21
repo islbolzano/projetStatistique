@@ -1,0 +1,167 @@
+﻿
+==========================================================================
+PARTIE 1 - NETTOYAGE ET FUSION
+==========================================================================
+Ménages : 15970 (attendu 15970) | Individus : 75691 (attendu 75691)
+
+Contrôles (nombre de ménages concernés, 0 = parfait) :
+  Identifiants de ménage en double                                          0
+  Ménages avec une valeur manquante (hors profession)                       0
+  Ménages avec une dépense négative                                         0
+  Somme des 10 postes différente du total (plus de 1 DH)                    0
+  Taille déclarée différente de DAM / DAP                                   0
+  Taille différente du nombre d'individus                                   0
+  Poids individuel différent de poids ménage x taille (plus de 1 %)     14338
+  Ménages sans chef ou avec plusieurs chefs                                 0
+  Sexe du chef différent entre les deux fichiers                            0
+  Chefs sans profession déclarée (exclus du modèle)                        44
+
+Dépenses par personne extrêmes, signalées mais conservées : 5
+Base d'analyse : 15970 ménages, 56 variables
+
+==========================================================================
+PARTIE 2 - COMPARAISON AVEC LE HCP
+==========================================================================
+Dépense par personne - National                 15,876 | HCP    15,876 |  -0.00 %     | oui
+Dépense par ménage - National                   76,317 | HCP    76,317 |  +0.00 %     | oui
+Gini - National                                   39.5 | HCP      39.5 |  +0.05 point | oui
+Dépense par personne - Urbain                   19,513 | HCP    19,513 |  +0.00 %     | oui
+Dépense par ménage - Urbain                     87,277 | HCP    87,277 |  +0.00 %     | oui
+Gini - Urbain                                     38.8 | HCP      38.8 |  +0.01 point | oui
+Dépense par personne - Rural                    10,425 | HCP    10,425 |  -0.00 %     | oui
+Dépense par ménage - Rural                      55,554 | HCP    55,554 |  -0.00 %     | oui
+Gini - Rural                                      31.7 | HCP      31.7 |  -0.01 point | oui
+Alimentation - National                           36.8 | HCP      37.0 |  -0.22 point | NON
+Alimentation - Urbain                             33.2 | HCP      33.3 |  -0.05 point | oui
+Alimentation - Rural                              47.3 | HCP      47.3 |  -0.00 point | oui
+Habitation et énergie - National                  23.2 | HCP      23.0 |  +0.15 point | oui
+Habitation et énergie - Urbain                    24.3 | HCP      24.2 |  +0.08 point | oui
+Habitation et énergie - Rural                     19.8 | HCP      19.8 |  -0.02 point | oui
+Hygiène et soins médicaux - National               8.8 | HCP       8.7 |  +0.09 point | oui
+Hygiène et soins médicaux - Urbain                 9.2 | HCP       9.2 |  +0.01 point | oui
+Hygiène et soins médicaux - Rural                  7.5 | HCP       7.5 |  +0.03 point | oui
+Transport - National                               7.1 | HCP       7.1 |  +0.03 point | oui
+Transport - Urbain                                 7.4 | HCP       7.4 |  -0.04 point | oui
+Transport - Rural                                  6.4 | HCP       6.5 |  -0.05 point | oui
+Enseignement - National                            3.8 | HCP       3.7 |  +0.08 point | oui
+Enseignement - Urbain                              4.5 | HCP       4.4 |  +0.08 point | oui
+Enseignement - Rural                               1.7 | HCP       1.7 |  -0.01 point | oui
+Habillement - National                             3.2 | HCP       3.2 |  +0.02 point | oui
+Habillement - Urbain                               3.2 | HCP       3.3 |  -0.07 point | oui
+Habillement - Rural                                3.2 | HCP       3.2 |  -0.04 point | oui
+Équipements ménagers - National                    3.1 | HCP       3.2 |  -0.05 point | oui
+Équipements ménagers - Urbain                      3.0 | HCP       3.1 |  -0.07 point | oui
+Équipements ménagers - Rural                       3.5 | HCP       3.5 |  -0.01 point | oui
+Communication - National                           2.2 | HCP       2.2 |  +0.03 point | oui
+Communication - Urbain                             2.5 | HCP       2.5 |  -0.03 point | oui
+Communication - Rural                              1.5 | HCP       1.5 |  -0.01 point | oui
+Loisirs et culture - National                      1.9 | HCP       1.9 |  -0.01 point | oui
+Loisirs et culture - Urbain                        2.2 | HCP       2.2 |  -0.04 point | oui
+Loisirs et culture - Rural                         1.1 | HCP       1.1 |  -0.01 point | oui
+Autres biens et services - National                9.9 | HCP      10.0 |  -0.11 point | oui
+Autres biens et services - Urbain                 10.5 | HCP      10.4 |  +0.12 point | oui
+Autres biens et services - Rural                   8.0 | HCP       7.9 |  +0.13 point | oui
+Dépense par personne - Quintile 1                5,320 | HCP     5,320 |  +0.00 %     | oui
+Dépense par personne - Quintile 5               37,301 | HCP    37,301 |  -0.00 %     | oui
+Dépense par personne - Décile 1                  4,287 | HCP     4,287 |  +0.01 %     | oui
+Dépense par personne - Décile 10                50,622 | HCP    50,622 |  -0.00 %     | oui
+Part des dépenses - Quintile 1                     6.5 | HCP       6.7 |  -0.23 point | NON
+Part des dépenses - Quintile 5                    47.8 | HCP      47.0 |  +0.82 point | NON
+Part des dépenses - 50 % les moins aisés          23.6 | HCP      24.2 |  -0.58 point | NON
+Part alimentaire - Quintile 1                     49.6 | HCP      49.6 |  -0.04 point | oui
+Part alimentaire - Quintile 5                     29.0 | HCP      29.1 |  -0.09 point | oui
+Part alimentaire - Décile 1                       50.2 | HCP      50.3 |  -0.07 point | oui
+Part alimentaire - Décile 10                      25.9 | HCP      25.9 |  -0.03 point | oui
+
+Conformes : 46 sur 50
+
+==========================================================================
+PARTIE 3 - PRESSION BUDGÉTAIRE (alimentation + habitation et énergie + santé)
+==========================================================================
+Ensemble                 pression  68.7 % | hors loyer  63.3 %
+Rural                    pression  74.6 % | hors loyer  72.1 %
+Urbain                   pression  66.7 % | hors loyer  60.1 %
+Quintile 1               pression  82.1 % | hors loyer  79.2 %
+Quintile 2               pression  79.2 % | hors loyer  75.9 %
+Quintile 3               pression  76.6 % | hors loyer  72.6 %
+Quintile 4               pression  73.3 % | hors loyer  68.7 %
+Quintile 5               pression  60.2 % | hors loyer  53.2 %
+Taille 1-2               pression  71.3 % | hors loyer  64.3 %
+Taille 3-4               pression  67.5 % | hors loyer  61.3 %
+Taille 5-6               pression  68.5 % | hors loyer  63.4 %
+Taille 7 et plus         pression  69.9 % | hors loyer  66.3 %
+Quintile 1 - Rural       pression  81.6 % | hors loyer  79.3 %
+Quintile 2 - Rural       pression  78.3 % | hors loyer  76.1 %
+Quintile 3 - Rural       pression  75.3 % | hors loyer  73.0 %
+Quintile 4 - Rural       pression  72.0 % | hors loyer  69.6 %
+Quintile 5 - Rural       pression  66.7 % | hors loyer  63.9 %
+Quintile 1 - Urbain      pression  83.2 % | hors loyer  79.1 %
+Quintile 2 - Urbain      pression  80.2 % | hors loyer  75.7 %
+Quintile 3 - Urbain      pression  77.4 % | hors loyer  72.3 %
+Quintile 4 - Urbain      pression  73.8 % | hors loyer  68.3 %
+Quintile 5 - Urbain      pression  59.5 % | hors loyer  51.9 %
+
+==========================================================================
+PARTIE 4 - FRACTIONAL LOGIT
+==========================================================================
+
+--- Part de l'alimentation (loi d'Engel) ---
+Observations                                       15926
+Ménages exclus                                     44
+Moyenne de la variable (%)                         41.884
+Effet de +10 % de dépense par personne (points)    -0.706
+Élasticité-dépense du poste                        0.823
+Test RESET (p-value)                               0.000
+
+Variable                                  Coef.    E.T.       p     Effet (points)
+Constante                                 2.966   0.101   0.000 ***               
+Log dépense par personne                 -0.312   0.010   0.000 ***          -7.40
+Log taille du ménage                     -0.184   0.012   0.000 ***          -4.35
+Part des moins de 15 ans                  0.073   0.025   0.004 ***          +1.73
+Âge du chef                               0.000   0.000   0.579              +0.01
+Chef femme                               -0.067   0.014   0.000 ***          -1.58
+Rural                                     0.246   0.012   0.000 ***          +5.92
+Instruction : Préscolaire ou autre       -0.062   0.019   0.001 ***          -1.49
+Instruction : Primaire                   -0.083   0.012   0.000 ***          -1.99
+Instruction : Collégial                  -0.093   0.016   0.000 ***          -2.23
+Instruction : Secondaire qualifiant      -0.174   0.019   0.000 ***          -4.12
+Instruction : Supérieur                  -0.236   0.025   0.000 ***          -5.56
+Profession : Inactif ou chômeur          -0.118   0.017   0.000 ***          -2.82
+Profession : Cadre supérieur             -0.284   0.032   0.000 ***          -6.68
+Profession : Cadre moyen, employé        -0.102   0.020   0.000 ***          -2.44
+Profession : Commerçant                  -0.086   0.020   0.000 ***          -2.06
+Profession : Artisan, ouvrier qualifié   -0.089   0.016   0.000 ***          -2.14
+Profession : Manoeuvre, petit métier     -0.095   0.017   0.000 ***          -2.27
+
+--- Pression budgétaire ---
+Observations                                       15926
+Ménages exclus                                     44
+Moyenne de la variable (%)                         75.536
+Effet de +10 % de dépense par personne (points)    -1.186
+Élasticité-dépense du poste                        0.835
+Test RESET (p-value)                               0.000
+
+Variable                                  Coef.    E.T.       p     Effet (points)
+Constante                                 8.774   0.134   0.000 ***               
+Log dépense par personne                 -0.707   0.013   0.000 ***         -12.45
+Log taille du ménage                     -0.701   0.016   0.000 ***         -12.34
+Part des moins de 15 ans                  0.062   0.033   0.061 *            +1.08
+Âge du chef                               0.006   0.001   0.000 ***          +0.11
+Chef femme                                0.035   0.019   0.059 *            +0.62
+Rural                                    -0.109   0.016   0.000 ***          -1.92
+Instruction : Préscolaire ou autre       -0.068   0.024   0.004 ***          -1.19
+Instruction : Primaire                   -0.068   0.016   0.000 ***          -1.19
+Instruction : Collégial                  -0.095   0.021   0.000 ***          -1.67
+Instruction : Secondaire qualifiant      -0.132   0.023   0.000 ***          -2.35
+Instruction : Supérieur                  -0.183   0.029   0.000 ***          -3.28
+Profession : Inactif ou chômeur          -0.013   0.022   0.542              -0.23
+Profession : Cadre supérieur             -0.243   0.039   0.000 ***          -4.40
+Profession : Cadre moyen, employé        -0.231   0.025   0.000 ***          -4.18
+Profession : Commerçant                  -0.059   0.025   0.021 **           -1.02
+Profession : Artisan, ouvrier qualifié   -0.080   0.021   0.000 ***          -1.39
+Profession : Manoeuvre, petit métier     -0.064   0.023   0.006 ***          -1.11
+
+==========================================================================
+TERMINÉ
+==========================================================================
+Résultats enregistrés dans : C:\Users\hp\Downloads\ENCDM_resultats

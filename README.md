@@ -16,6 +16,17 @@ docs/
   dossier_equipe.pdf
   note_de_synthese.pdf
   rapport_HCP_ENCDM_2014.pdf          # rapport HCP ENCDM 2014
+  rapport_equipe.pdf
+  rapport.txt                         # compte rendu de l'analyse
+  resume_programme_ENCDM.docx
+figures/
+  budget_selon_milieu.jpeg
+  courbe_lorenz.png
+  loi_engel.jpeg
+  pression_budgetaire.jpeg
+  regression.jpeg
+results/
+  resultats_encdm_comparaison_hcp.csv # comparaison des indicateurs avec le HCP
 ```
 
 Les fichiers `.sav` s’ouvrent avec SPSS, PSPP ou Python (`pyreadstat`).

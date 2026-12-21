@@ -1,0 +1,51 @@
+Indicateur;Obtenu;HCP;Unité;Écart;Unité de l'écart;Conforme
+Dépense par personne - National;15 875,68;15 876,00;DH;0,00;%;oui
+Dépense par ménage - National;76 317,23;76 317,00;DH;0,00;%;oui
+Gini - National;39,55;39,50;%;0,05;point;oui
+Dépense par personne - Urbain;19 513,34;19 513,00;DH;0,00;%;oui
+Dépense par ménage - Urbain;87 277,01;87 277,00;DH;0,00;%;oui
+Gini - Urbain;38,81;38,80;%;0,01;point;oui
+Dépense par personne - Rural;10 425,00;10 425,00;DH;0,00;%;oui
+Dépense par ménage - Rural;55 553,52;55 554,00;DH;0,00;%;oui
+Gini - Rural;31,69;31,70;%;-0,01;point;oui
+Alimentation - National;36,78;37,00;%;-0,22;point;NON
+Alimentation - Urbain;33,25;33,30;%;-0,05;point;oui
+Alimentation - Rural;47,30;47,30;%;0,00;point;oui
+Habitation et énergie - National;23,15;23,00;%;0,15;point;oui
+Habitation et énergie - Urbain;24,28;24,20;%;0,08;point;oui
+Habitation et énergie - Rural;19,78;19,80;%;-0,02;point;oui
+Hygiène et soins médicaux - National;8,79;8,70;%;0,09;point;oui
+Hygiène et soins médicaux - Urbain;9,21;9,20;%;0,01;point;oui
+Hygiène et soins médicaux - Rural;7,53;7,50;%;0,03;point;oui
+Transport - National;7,13;7,10;%;0,03;point;oui
+Transport - Urbain;7,36;7,40;%;-0,04;point;oui
+Transport - Rural;6,45;6,50;%;-0,05;point;oui
+Enseignement - National;3,78;3,70;%;0,08;point;oui
+Enseignement - Urbain;4,48;4,40;%;0,08;point;oui
+Enseignement - Rural;1,69;1,70;%;-0,01;point;oui
+Habillement - National;3,22;3,20;%;0,02;point;oui
+Habillement - Urbain;3,23;3,30;%;-0,07;point;oui
+Habillement - Rural;3,16;3,20;%;-0,04;point;oui
+Équipements ménagers - National;3,15;3,20;%;-0,05;point;oui
+Équipements ménagers - Urbain;3,03;3,10;%;-0,07;point;oui
+Équipements ménagers - Rural;3,49;3,50;%;-0,01;point;oui
+Communication - National;2,23;2,20;%;0,03;point;oui
+Communication - Urbain;2,47;2,50;%;-0,03;point;oui
+Communication - Rural;1,49;1,50;%;-0,01;point;oui
+Loisirs et culture - National;1,89;1,90;%;-0,01;point;oui
+Loisirs et culture - Urbain;2,16;2,20;%;-0,04;point;oui
+Loisirs et culture - Rural;1,09;1,10;%;-0,01;point;oui
+Autres biens et services - National;9,89;10,00;%;-0,11;point;oui
+Autres biens et services - Urbain;10,52;10,40;%;0,12;point;oui
+Autres biens et services - Rural;8,03;7,90;%;0,13;point;oui
+Dépense par personne - Quintile 1;5 320,15;5 320,00;DH;0,00;%;oui
+Dépense par personne - Quintile 5;37 300,54;37 301,00;DH;0,00;%;oui
+Dépense par personne - Décile 1;4 287,23;4 287,00;DH;0,01;%;oui
+Dépense par personne - Décile 10;50 621,83;50 622,00;DH;0,00;%;oui
+Part des dépenses - Quintile 1;6,47;6,70;%;-0,23;point;NON
+Part des dépenses - Quintile 5;47,82;47,00;%;0,82;point;NON
+Part des dépenses - 50 % les moins aisés;23,62;24,20;%;-0,58;point;NON
+Part alimentaire - Quintile 1;49,56;49,60;%;-0,04;point;oui
+Part alimentaire - Quintile 5;29,01;29,10;%;-0,09;point;oui
+Part alimentaire - Décile 1;50,23;50,30;%;-0,07;point;oui
+Part alimentaire - Décile 10;25,87;25,90;%;-0,03;point;oui
