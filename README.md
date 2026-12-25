@@ -7,6 +7,8 @@ Enquête nationale sur la consommation et les dépenses des ménages (ENCDM) 201
 ## Structure
 
 ```
+notebooks/
+  analyse_encdm.ipynb               # exploration et analyse des données ENCDM
 data/
   data_indiv.sav                      # données individuelles (SPSS)
   data_menage.sav                     # données ménages (SPSS)
@@ -30,3 +32,4 @@ results/
 ```
 
 Les fichiers `.sav` s’ouvrent avec SPSS, PSPP ou Python (`pyreadstat`).
+Le notebook lit les fichiers `.sav` depuis `data/` et écrit ses résultats dans `results/`.
