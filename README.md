@@ -14,6 +14,7 @@ data/
   data_menage.sav                     # données ménages (SPSS)
   nomenclature_bien_service_2014.xlsx # nomenclature des biens et services
   note_technique.xlsx                 # note technique
+  base_analyse(in).csv
 docs/
   dossier_equipe.pdf
   note_de_synthese.pdf
